@@ -1,6 +1,6 @@
 ## Caravan Leads
 
-Ready B2B contact lists for emerging markets: **94,525 importers, distributors, dealers and agents in 36 countries**, 15 sectors. Each list is an Excel file with phone, WhatsApp status, email where published, website, Google Maps link and the date each row was collected. Free sample before you buy.
+Ready B2B contact lists for emerging markets: **94,525 importers, distributors, dealers and agents in 36 countries**, 15 sectors. Each list is an Excel file with phone, WhatsApp status, email where published, website, Google Maps link and the date each row was collected. Free sample before you buy. One country of up to 300 companies starts at $99, and every purchase includes one free update after 3 months on request.
 
 - Website: https://caravanleads.com
 - Telegram channel: [t.me/caravanleads](https://t.me/caravanleads) (market maps, sales tips, free samples)
