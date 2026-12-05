@@ -3,6 +3,7 @@
 Ready B2B contact lists for emerging markets: **94,525 importers, distributors, dealers and agents in 36 countries**, 15 sectors. Each list is an Excel file with phone, WhatsApp status, email where published, website, Google Maps link and the date each row was collected. Free sample before you buy.
 
 - Website: https://caravanleads.com
+- Telegram channel: [t.me/caravanleads](https://t.me/caravanleads) (market maps, sales tips, free samples)
 - Open dataset (counts by country and city, CC BY 4.0): [caravanleads/emerging-markets-b2b-company-counts](https://github.com/caravanleads/emerging-markets-b2b-company-counts) · DOI [10.5281/zenodo.24837033](https://doi.org/10.5281/zenodo.24837033)
 - Contact: andrey@caravanleads.com · WhatsApp +7 938 533 4703
 
