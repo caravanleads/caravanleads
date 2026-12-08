@@ -1,6 +1,6 @@
 ## Caravan Leads
 
-Ready B2B contact lists for emerging markets: **94,525 importers, distributors, dealers and agents in 36 countries**, 15 sectors. Each list is an Excel file with phone, WhatsApp status, email where published, website, Google Maps link and the date each row was collected. Free sample before you buy. New customers can start with one country of up to 100 companies for $99 (offer until 31 March 2027), and every purchase includes one free update after 3 months on request.
+Ready B2B contact lists for emerging markets: **169,616 importers, distributors, dealers and agents in 45 countries**, 15 sectors. Each list is an Excel file with phone, WhatsApp status, email where published, website, Google Maps link and the date each row was collected. Free sample before you buy. New customers can start with one country of up to 100 companies for $99 (offer until 31 March 2027), and every purchase includes one free update after 3 months on request.
 
 - Website: https://caravanleads.com
 - Telegram channel: [t.me/caravanleads](https://t.me/caravanleads) (market maps, sales tips, free samples)
@@ -9,18 +9,18 @@ Ready B2B contact lists for emerging markets: **94,525 importers, distributors, 
 
 ### Databases
 
+- [Study-Abroad Agents](https://caravanleads.com/study-abroad-agents): 25,631 companies in 16 countries
+- [Pharma Distributors & Medical Suppliers](https://caravanleads.com/pharma-distributors): 25,583 companies in 8 countries
 - [Car Importers & Dealers](https://caravanleads.com/car-importers): 24,078 companies in 21 countries
-- [Study-Abroad Agents](https://caravanleads.com/study-abroad-agents): 13,321 companies in 10 countries
+- [Auto Parts, Tyres & Lubricants](https://caravanleads.com/auto-parts-tyres-lubricants): 14,750 companies in 17 countries
 - [Timber & Lumber Buyers](https://caravanleads.com/timber-lumber-buyers): 12,364 companies in 14 countries
-- [Auto Parts, Tyres & Lubricants](https://caravanleads.com/auto-parts-tyres-lubricants): 11,400 companies in 11 countries
-- [Solar Distributors & Installers](https://caravanleads.com/solar-distributors-installers): 9,215 companies in 10 countries
-- [Private & International Schools](https://caravanleads.com/private-international-schools): 5,220 companies in 3 countries
-- [Pharma Distributors & Medical Suppliers](https://caravanleads.com/pharma-distributors): 3,441 companies in 2 countries
-- [Freight Forwarders & Customs Brokers](https://caravanleads.com/freight-forwarders-customs-brokers): 3,384 companies in 4 countries
-- [Heavy Equipment Dealers & Rental](https://caravanleads.com/heavy-equipment-dealers): 2,997 companies in 3 countries
-- [Phone & Accessories Dealers](https://caravanleads.com/phone-accessories-dealers): 2,641 companies in 3 countries
-- [Car Rental Companies](https://caravanleads.com/car-rental-companies): 2,104 companies in 4 countries
-- [CCTV & Security Dealers](https://caravanleads.com/cctv-security-dealers): 1,533 companies in 3 countries
-- [Tiles & Sanitary Importers](https://caravanleads.com/tiles-sanitary-importers): 1,013 companies in 2 countries
-- [Furniture Importers & Showrooms](https://caravanleads.com/furniture-importers-showrooms): 957 companies in 2 countries
-- [Real Estate Agencies](https://caravanleads.com/real-estate-agencies): 857 companies in 3 countries
+- [Phone & Accessories Dealers](https://caravanleads.com/phone-accessories-dealers): 12,052 companies in 8 countries
+- [Solar Distributors & Installers](https://caravanleads.com/solar-distributors-installers): 10,824 companies in 16 countries
+- [Private & International Schools](https://caravanleads.com/private-international-schools): 10,502 companies in 8 countries
+- [Freight Forwarders & Customs Brokers](https://caravanleads.com/freight-forwarders-customs-brokers): 7,522 companies in 10 countries
+- [Heavy Equipment Dealers & Rental](https://caravanleads.com/heavy-equipment-dealers): 5,979 companies in 9 countries
+- [Car Rental Companies](https://caravanleads.com/car-rental-companies): 5,696 companies in 10 countries
+- [Real Estate Agencies](https://caravanleads.com/real-estate-agencies): 4,545 companies in 7 countries
+- [CCTV & Security Dealers](https://caravanleads.com/cctv-security-dealers): 4,045 companies in 8 countries
+- [Tiles & Sanitary Importers](https://caravanleads.com/tiles-sanitary-importers): 3,207 companies in 8 countries
+- [Furniture Importers & Showrooms](https://caravanleads.com/furniture-importers-showrooms): 2,838 companies in 8 countries
