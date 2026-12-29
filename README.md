@@ -7,6 +7,10 @@ Ready B2B contact lists for emerging markets: **665,778 companies in 94 niche da
 - Contact: andrey@caravanleads.com
 - Updated: 14 December 2026 (numbers are refreshed every week)
 
+### Selling into these markets?
+
+We help suppliers and exporters find buyers: a ready list of the companies that buy or resell your product. Start with what you sell: [spare parts and tyres](https://caravanleads.com/find-buyers#spare-parts) · [cars](https://caravanleads.com/find-buyers#cars) · [solar](https://caravanleads.com/find-buyers#solar) · [building materials](https://caravanleads.com/find-buyers#building-materials) · [food and FMCG](https://caravanleads.com/find-buyers#food) · [medicines and equipment](https://caravanleads.com/find-buyers#medical) · [all categories](https://caravanleads.com/find-buyers)
+
 ### Open data (counts only, CC BY 4.0)
 
 - [All markets by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts) | [Zenodo, with DOI](https://zenodo.org/records/25121849) | [Kaggle](https://www.kaggle.com/datasets/caravanleads/b2b-company-counts-emerging-markets-dec-2026) | [Hugging Face](https://huggingface.co/datasets/caravanleads/emerging-markets-b2b-company-counts)
