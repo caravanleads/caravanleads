@@ -16,7 +16,7 @@ We help suppliers and exporters find buyers: a ready list of the companies that 
 - [All markets by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts) | [Zenodo, with DOI](https://zenodo.org/records/25121849) | [Kaggle](https://www.kaggle.com/datasets/caravanleads/b2b-company-counts-emerging-markets-dec-2026) | [Hugging Face](https://huggingface.co/datasets/caravanleads/emerging-markets-b2b-company-counts)
 - [UAE: 185,691 companies in 93 niches](https://github.com/caravanleads/uae-b2b-company-counts)
 - [Saudi Arabia: 99,157 companies in 94 niches](https://github.com/caravanleads/saudi-arabia-business-statistics)
-- [Africa: 265,302 records in 12 countries](https://github.com/caravanleads/africa-b2b-company-counts)
+- [Africa: 277,025 records in 14 countries](https://github.com/caravanleads/africa-b2b-company-counts)
 - [Gulf auto sector: 65,083 records in 6 countries](https://github.com/caravanleads/gulf-auto-sector-counts)
 
 ### Largest databases
