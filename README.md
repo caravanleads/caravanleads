@@ -1,11 +1,11 @@
 ## Caravan Leads
 
-Ready B2B contact lists for emerging markets: **665,778 companies in 94 niche databases across 46 countries**. Each list is an Excel file with phone, WhatsApp status, email where published, website, and the date each row was collected. Free sample before you buy. New customers can start with one country of up to 100 companies for $99 (offer until 31 March 2027), and every purchase includes one free update after 3 months on request.
+Ready B2B contact lists for emerging markets: **1,113,069 companies in 115 niche databases across 56 countries**. Each list is an Excel file with phone, WhatsApp status, email where published, website, and the date each row was collected. Free sample before you buy. New customers can start with one country of up to 100 companies for $99 (offer until 31 March 2027), and every purchase includes one free update after 3 months on request.
 
 - Website: https://caravanleads.com
 - Telegram channel: [t.me/caravanleads](https://t.me/caravanleads) (market maps, sales tips, free samples)
 - Contact: andrey@caravanleads.com
-- Updated: 14 December 2026 (numbers are refreshed every week)
+- Updated: 29 December 2026 (numbers are refreshed every week)
 
 ### Selling into these markets?
 
@@ -14,27 +14,27 @@ We help suppliers and exporters find buyers: a ready list of the companies that 
 ### Open data (counts only, CC BY 4.0)
 
 - [All markets by country and city](https://github.com/caravanleads/emerging-markets-b2b-company-counts) | [Zenodo, with DOI](https://zenodo.org/records/25121849) | [Kaggle](https://www.kaggle.com/datasets/caravanleads/b2b-company-counts-emerging-markets-dec-2026) | [Hugging Face](https://huggingface.co/datasets/caravanleads/emerging-markets-b2b-company-counts)
-- [UAE: 165,492 companies in 77 niches](https://github.com/caravanleads/uae-b2b-company-counts)
-- [Saudi Arabia: 93,751 companies in 76 niches](https://github.com/caravanleads/saudi-arabia-business-statistics)
-- [Africa: 178,727 records in 12 countries](https://github.com/caravanleads/africa-b2b-company-counts)
-- [Gulf auto sector: 62,208 records in 6 countries](https://github.com/caravanleads/gulf-auto-sector-counts)
+- [UAE: 185,691 companies in 93 niches](https://github.com/caravanleads/uae-b2b-company-counts)
+- [Saudi Arabia: 99,157 companies in 94 niches](https://github.com/caravanleads/saudi-arabia-business-statistics)
+- [Africa: 265,302 records in 12 countries](https://github.com/caravanleads/africa-b2b-company-counts)
+- [Gulf auto sector: 65,083 records in 6 countries](https://github.com/caravanleads/gulf-auto-sector-counts)
 
 ### Largest databases
 
-- [Restaurants & cafes](https://caravanleads.com/restaurants-cafes): 39,959 companies in 10 countries
-- [Study-Abroad Agents](https://caravanleads.com/study-abroad-agents): 25,631 companies in 16 countries
-- [Pharma Distributors & Medical Suppliers](https://caravanleads.com/pharma-distributors): 25,583 companies in 8 countries
+- [Restaurants & cafes](https://caravanleads.com/restaurants-cafes): 59,690 companies in 10 countries
+- [Auto Parts, Tyres & Lubricants](https://caravanleads.com/auto-parts-tyres-lubricants): 49,184 companies in 40 countries
+- [Fashion & apparel](https://caravanleads.com/fashion-apparel): 40,562 companies in 23 countries
+- [Auto repair & tyres](https://caravanleads.com/auto-repair-tyres): 35,609 companies in 21 countries
+- [Building contractors](https://caravanleads.com/building-contractors): 31,155 companies in 21 countries
+- [Building materials](https://caravanleads.com/building-materials): 31,006 companies in 35 countries
+- [Factories & manufacturers](https://caravanleads.com/factories-manufacturers): 30,178 companies in 26 countries
+- [Pharma Distributors & Medical Suppliers](https://caravanleads.com/pharma-distributors): 24,865 companies in 8 countries
 - [Car Importers & Dealers](https://caravanleads.com/car-importers): 24,078 companies in 21 countries
-- [Auto repair & tyres](https://caravanleads.com/auto-repair-tyres): 23,546 companies in 7 countries
-- [Factories & manufacturers](https://caravanleads.com/factories-manufacturers): 23,012 companies in 12 countries
-- [Medical equipment & clinics](https://caravanleads.com/medical-equipment-clinics): 21,534 companies in 12 countries
-- [Building contractors](https://caravanleads.com/building-contractors): 20,813 companies in 7 countries
-- [Importers & wholesalers](https://caravanleads.com/importers-wholesalers): 17,235 companies in 8 countries
-- [Auto Parts, Tyres & Lubricants](https://caravanleads.com/auto-parts-tyres-lubricants): 14,941 companies in 17 countries
-- [Fashion & apparel](https://caravanleads.com/fashion-apparel): 14,926 companies in 9 countries
-- [Advertising agencies](https://caravanleads.com/advertising-agencies): 14,674 companies in 6 countries
-- [Building materials](https://caravanleads.com/building-materials): 12,426 companies in 12 countries
-- [Timber & Lumber Buyers](https://caravanleads.com/timber-lumber-buyers): 12,364 companies in 14 countries
-- [Fit-out & MEP](https://caravanleads.com/fit-out-mep): 12,364 companies in 6 countries
+- [Car dealers](https://caravanleads.com/car-dealers): 23,745 companies in 25 countries
+- [Study-Abroad Agents](https://caravanleads.com/study-abroad-agents): 23,503 companies in 23 countries
+- [Medical equipment & clinics](https://caravanleads.com/medical-equipment-clinics): 20,450 companies in 12 countries
+- [Banks, insurance & exchange](https://caravanleads.com/banks-insurance-exchange): 20,251 companies in 24 countries
+- [Metal fabrication & glass](https://caravanleads.com/metal-fabrication-glass): 20,018 companies in 24 countries
+- [Computers & IT hardware](https://caravanleads.com/computers-it-hardware): 18,364 companies in 26 countries
 
-All 94 databases: https://caravanleads.com
+All 115 databases: https://caravanleads.com
