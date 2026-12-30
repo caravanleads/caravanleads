@@ -5,7 +5,7 @@ Ready B2B contact lists for emerging markets: **1,113,069 companies in 115 niche
 - Website: https://caravanleads.com
 - Telegram channel: [t.me/caravanleads](https://t.me/caravanleads) (market maps, sales tips, free samples)
 - Contact: andrey@caravanleads.com
-- Updated: 29 December 2026 (numbers are refreshed every week)
+- Updated: 31 December 2026 (numbers are refreshed every week)
 
 ### Selling into these markets?
 
